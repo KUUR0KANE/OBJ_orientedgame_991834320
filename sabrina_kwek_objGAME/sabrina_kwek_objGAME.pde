@@ -1,4 +1,11 @@
 //test file for github repo
+
+
+
+//call the constructors
+Pan fryingpan= new Pan();
+
+
 void setup(){
   size(1000,1000);
 }
@@ -19,15 +26,12 @@ void draw(){
   rect(0,0,1000,140);
   
   //draw the pan
-  fryingpan();
+  fryingpan.fryingpan();
   
 }
 
 
 
-void fryingpan(){
-  fill(20);
-  circle(mouseX,mouseY, 500);
+
   
   
-}

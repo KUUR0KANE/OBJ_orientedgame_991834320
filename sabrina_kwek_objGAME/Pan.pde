@@ -12,8 +12,8 @@ class Pan{
 void fryingpan(){
   panpos.x= mouseX;
   panpos.y= mouseY;
-  panpos.x= constrain(panpos.x,300,700);
-  panpos.y= constrain(panpos.y,300,600);
+  panpos.x= constrain(panpos.x,400,600);
+  panpos.y= constrain(panpos.y,400,600);
   
   
   fill(20);

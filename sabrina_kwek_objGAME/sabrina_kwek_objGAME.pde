@@ -1,13 +1,19 @@
-//test file for github repo
+//import handy renderer for the win/lose screen 
+import org.gicentre.handy.*;
+HandyRenderer h;//declaring
 
 
 
-//call the constructors
+
+//call the constructors--> class//object name//new constructor()
 Pan fryingpan= new Pan();
-
+Lose lose= new Lose();
+Win win= new Win();
+Meter mbar=new Meter();
 
 void setup(){
   size(1000,1000);
+   h = new HandyRenderer(this);// type h in front of primitive shapes to render
 }
 
 void draw(){
@@ -26,8 +32,14 @@ void draw(){
   rect(0,0,1000,140);
   
   //draw the pan
-  fryingpan.fryingpan();
+  fryingpan.Fryingpan();
   
+  
+  /////////////////////////TEST DRAWINGS////////////////////
+  
+  //lose.LoseScreen();
+  //win.WinScreen();
+mbar.MeterBar();//move this to be beneath the pan after ur done testing
 }
 
 

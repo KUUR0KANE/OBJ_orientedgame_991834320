@@ -9,16 +9,22 @@ class Pan{
  }
  
  //draw the frying pan
-void fryingpan(){
+void Fryingpan(){
   panpos.x= mouseX;
   panpos.y= mouseY;
   panpos.x= constrain(panpos.x,400,600);
-  panpos.y= constrain(panpos.y,400,600);
+  panpos.y= constrain(panpos.y,400,500);
   
-  
+  //pan handle
+  fill(20);
+  rect(panpos.x-50,panpos.y+280,100,200);
+  fill(#625951);
+  rect(panpos.x-50,panpos.y+450,100,110);
+  //pan surface
   fill(20);
   circle(panpos.x,panpos.y, 600);
-  circle(panpos.x,panpos.y, 500);
+  fill(30);
+  circle(panpos.x,panpos.y, 540);
 }//close the frying pan fucntion
  
  

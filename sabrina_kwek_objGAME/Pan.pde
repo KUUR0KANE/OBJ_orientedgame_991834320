@@ -13,7 +13,7 @@ void Fryingpan(){
   panpos.x= mouseX;
   panpos.y= mouseY;
   panpos.x= constrain(panpos.x,400,600);
-  panpos.y= constrain(panpos.y,400,500);
+  panpos.y= constrain(panpos.y,450,600);
   
   //pan handle
   fill(20);
@@ -23,7 +23,7 @@ void Fryingpan(){
   //pan surface
   fill(20);
   circle(panpos.x,panpos.y, 600);
-  fill(30);
+  fill(40);
   circle(panpos.x,panpos.y, 540);
 }//close the frying pan fucntion
  

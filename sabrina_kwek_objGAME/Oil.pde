@@ -18,8 +18,7 @@ class Oil {
 
   void oilParticle() {
     fill(#FCDE6E,100);
-    h.setBackgroundColour(color(#F5B759,int(random(50,150))));
-    h.ellipse(Opos.x, Opos.y, 20, 20);//ellipse because handy renderer doesnt know what a circle is
+    ellipse(Opos.x, Opos.y, 20, 20);//ellipse because handy renderer doesnt know what a circle is
   }//close draw the oil particle
 
   //make the oil splash EVERYWHERE (hate when it does this btw)

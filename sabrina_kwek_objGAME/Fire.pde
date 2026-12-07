@@ -1,7 +1,7 @@
 class Fire {
 
-  int fireX;
-  int fireY;
+ float fireX;
+  float fireY;
   PVector Fsize;
  
   
@@ -12,7 +12,7 @@ class Fire {
 
 
   //draw the flames
-  void flameOn(int fireX, int fireY) {
+  void flameOn(float fireX, float fireY) {
 
     fill(#FFD734);
     h.setBackgroundColour(#FF8C1F);

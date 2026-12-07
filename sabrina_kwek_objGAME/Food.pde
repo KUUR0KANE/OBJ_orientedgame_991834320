@@ -49,6 +49,9 @@ class Food {
 
   //images?
   void foodMenu() {
+    for(int f=0; f<FoodImage.size()-5; f=f+1){
+     FoodImage.add(new PImage()); 
+    }   
   }//close the menu
   //Import the sprites for the food
 }//close food class

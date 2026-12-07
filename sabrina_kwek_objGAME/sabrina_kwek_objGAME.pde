@@ -16,13 +16,15 @@ PVector k4;//knob 4(right most)
 
 //call the constructors--> class//object name//new constructor()
 Pan fryingpan= new Pan();
-
 Meter mbar=new Meter();
 Food food;
 Fire fire=new Fire();
 
 //make array for oil particles
 Oil[]particles=new  Oil[int(random(5, 10))];//change the length if needed
+
+//make Array list for the food
+ArrayList<Food> menu=new ArrayList<Food>();
 
 void setup() {
   size(1000, 1000);
@@ -33,7 +35,7 @@ void setup() {
   k2= new PVector(250, 880);
   k3= new PVector(750, 880);
   k4= new PVector(900, 880);
- food =new Food(500, 500);
+ food =new Food(fryingpan.panpos.x,fryingpan.panpos.y);//position it relative to the pan position
 }
 
 void draw() {
@@ -54,7 +56,13 @@ void draw() {
 
   //draw the pan
   fryingpan.Fryingpan();
-
+  
+  //drawing the food
+  for(int f=0; f<2; f+=1){
+    menu.add(new Food(fryingpan.panpos.x,fryingpan.panpos.y));
+    menu.get(int(random(0,menu.size())));
+  
+}
   //////////////make the knobs MOVE!!
 
   //KNOB 1!
@@ -92,27 +100,14 @@ void draw() {
 
   /////////////////////////TEST DRAWINGS////////////////////
 
-  //lose.LoseScreen();
-  //win.WinScreen();
-
   mbar.MeterBar();//move this to be beneath the pan after ur done testing
   mbar.GreenBar();
   mbar.MoveBar();
   //red bar should be on top
   mbar.RedBar();
 
-  fire.flameOn(750, 600);
-  fire.flameOn(700, 700);
-  fire.flameOn(700,400);
-    //fire.flameOn(
-   // fire.flameOn(
-   // fire.flameOn(
-   // fire.flameOn(
-  //  fire.flameOn(
-    //fire.flameOn(
-   // fire.flameOn(
-
-
+  fire.flameOn((fryingpan.panpos.x+300),(fryingpan.panpos.y+0));
+fire.flameOn((fryingpan.panpos.x-300),(fryingpan.panpos.y+0));
 
     //draw the oil particles and make them splatter about the screen
     for (int i=0; i<particles.length; i=i+1) {
@@ -153,13 +148,13 @@ void draw() {
 ///////////////////////////////////////////////////////////ALL THE DRAWINGS//////////////////////////////////
 //draw the rotating knobs
 void knobs(float X, float Y) {
-  fill(0);
-  h.setBackgroundColour(color(100));
-  h.ellipse(X, Y, 100, 100);
-  h.rect(X-10, Y-70, 20, 30);
+  fill(50);
+  ellipse(X, Y, 100, 100);
+  rect(X-10, Y-70, 20, 30);
+  fill(100);
+  ellipse(X,Y,80,80);
   fill(255, 0, 0);
-  h.setBackgroundColour(color(#D10F1C));
-  h.rect(X-2, Y-70, 4, 10);
+  rect(X-2, Y-70, 4, 10);
 }//close knob drawing block
 
 //win screen

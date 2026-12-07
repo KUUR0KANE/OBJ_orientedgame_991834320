@@ -1,7 +1,9 @@
-class Food{
-  
+class Food {
+
   PVector Fpos;
   PVector speedr;//speed+direction
+
+
   //all my images!!!!
   PImage eggfry;
   PImage sausage;
@@ -10,56 +12,44 @@ class Food{
   PImage eels;
   PImage rice;
   PImage salmon;
-  
-  
+
+
+  //declare array list
+  ArrayList<PImage> FoodImage= new ArrayList<PImage>();
+
+  //int value for the list
+  int foodindex;
+
+
   //constructor
-  Food(float FoodX, float FoodY){
+  Food(float FoodX, float FoodY) {
     Fpos= new PVector(FoodX, FoodY);
-    speedr= new PVector(0.3,0.3);////////////change if needed
+    speedr= new PVector(0.3, 0.3);////////////change if needed
+
+    //loading images
+   // eggfry=loadImage("eggfry.png");
+ //   sausage= loadImage("sosej");
+ //   steak=loadImage("steak");
+ //   rice=loadImage("friedrice");
+ //   tomato=loadImage("tomaters");
+ //   salmon=loadImage("salmon");
+ //   eels=loadImage("eels");
+
+    //making list
+    FoodImage.add(eggfry);//0
+ //   FoodImage.add(sausage);//1
+ //   FoodImage.add(steak);//2
+ //   FoodImage.add(tomato);//3
+ //   FoodImage.add(rice);//4
+ //   FoodImage.add(eels);//5
+ //  FoodImage.add(salmon);//6
+
+    foodindex=int(random(0, 6));//get only an int value
   }
-  
+
   //images?
-  void foodMenu(){
-    eggfry=loadImage("eggfry.png");
-    sausage= loadImage("sosej.png");
-    steak=loadImage("steak.png");
-    rice=loadImage("friedrice.png");
-    tomato=loadImage("tomaters.png");
-    salmon=loadImage("salmon.png");
-    eels=loadImage("eels.png");
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+  void foodMenu() {
+    //image(eggfry, 500, 500);
   }//close the menu
   //Import the sprites for the food
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
 }//close food class

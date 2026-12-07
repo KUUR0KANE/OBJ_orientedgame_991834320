@@ -28,31 +28,4 @@ void Fryingpan(){
 }//close the frying pan fucntion
  
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
 }//close the class

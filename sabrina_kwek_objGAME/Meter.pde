@@ -4,13 +4,15 @@ class Meter{
   //make new PVectors
   PVector Bspeedr;//Bar speed+ direction
   PVector Bpos; //bar position
-  PVector Mpos;// Meter positio
+  PVector Mpos;// Meter position
+  int xlength;
   
   //constructor
   Meter(){
   //Mpos= new PVector(MX,MY);
   Mpos= new PVector(100,20);
-  
+  xlength=int( random(26,80));
+  Bspeedr= new PVector(random(0.1,0.3),0);//change x speed if needed
   
   }//close Meter constructor
   
@@ -28,7 +30,8 @@ class Meter{
 //draw the green bar and make it move
 void GreenBar(){
   fill(0,255,0);
-  rect(Mpos.x+40,Mpos.y+12, 50,76);//randomise the length each round
+  rect(Mpos.x+40,Mpos.y+12,xlength,76);//randomise the length each round
+  
   //if((Mpox.x-25)<120; Mpos.x+25>800; Mpos.x)
 }//close green bar
 

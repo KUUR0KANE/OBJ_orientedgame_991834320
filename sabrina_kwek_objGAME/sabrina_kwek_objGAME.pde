@@ -58,10 +58,9 @@ void draw() {
   fryingpan.Fryingpan();
   
   //drawing the food
-  for(int f=0; f<2; f+=1){
+  for(int f=0; f<1; f+=1){
     menu.add(new Food(fryingpan.panpos.x,fryingpan.panpos.y));
-    menu.get(int(random(0,menu.size())));
-  
+    //menu.get(f).food.foodMenu;
 }
   //////////////make the knobs MOVE!!
 

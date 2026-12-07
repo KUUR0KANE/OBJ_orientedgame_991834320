@@ -16,8 +16,7 @@ PVector k4;//knob 4(right most)
 
 //call the constructors--> class//object name//new constructor()
 Pan fryingpan= new Pan();
-Lose lose= new Lose();
-Win win= new Win();
+
 Meter mbar=new Meter();
 Food food;
 Fire fire=new Fire();
@@ -38,7 +37,7 @@ void setup() {
 }
 
 void draw() {
-  if(isPlaying==true){
+  if(  mbar.isPlaying==true){
   background(120);
   noStroke();
 
@@ -95,6 +94,7 @@ void draw() {
 
   //lose.LoseScreen();
   //win.WinScreen();
+
   mbar.MeterBar();//move this to be beneath the pan after ur done testing
   mbar.GreenBar();
   mbar.MoveBar();
@@ -130,16 +130,27 @@ void draw() {
   //button(400,800);
   }//close isPlaying=true
   else{
-  }//close isPlaying=false
+    if((mbar.Bpos.x+40+mbar.xlength)>mbar.Mpos.x+405 && (mbar.Bpos.x+40)<mbar.Mpos.x+395){
+    WinScreen();
+  }//close hitbox
+  
+  else{
+  LoseScreen();
+  }//close else
+  
+  
+  
+  }//close else for win screen
+  
+     
+    
+    
+    
+    
+
 }//close draw block
 
-
-//draw the replay button
-void button(float X, float Y) {
-  fill(100);
-  rect(X, Y, 200, 100);
-}//close button drawing block
-
+///////////////////////////////////////////////////////////ALL THE DRAWINGS//////////////////////////////////
 //draw the rotating knobs
 void knobs(float X, float Y) {
   fill(0);
@@ -151,8 +162,31 @@ void knobs(float X, float Y) {
   h.rect(X-2, Y-70, 4, 10);
 }//close knob drawing block
 
+//win screen
+ void WinScreen(){
+ fill(#70FF6F,200);//translucent GREEN screen
+ strokeWeight(1);//thinner lines to fill the screen
+ 
+ //using h. for the following so that the shapes have cool effects from the handy renderer again
+ h.setBackgroundColour(color(#5F905F,200));//fills the color between the lines, else its white
+ h.rect(0,0,width,height);
+ }//close win screen display
+
+//lose screen
+void LoseScreen(){
+ fill(230,0,0,200);//translucent RED screen
+ strokeWeight(1);//thinner lines to fill the screen
+ 
+ //using h. for the following so that the shapes have cool effects from the handy renderer
+ h.setBackgroundColour(color(#5F0601,200));//fills the color between the lines, else its white
+ h.rect(0,0,width,height);
+ 
+ }//close lose screen display
 
 
 //make the meter work
 void mousePressed() {
+  //if(mouseX>=400 && mouseX<=600 && mouseY>=800 && mouseY<=900){
+  mbar.isPlaying=!mbar.isPlaying;
+  //}//close if
 }//close mouse pressed block

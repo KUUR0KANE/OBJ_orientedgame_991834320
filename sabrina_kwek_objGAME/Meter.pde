@@ -7,9 +7,9 @@ class Meter{
   PVector Mpos;// Meter position
   int xlength;
   
-  boolean hitbox(){
-  return((Bpos.x+40+xlength)>Mpos.x+405 && (Bpos.x+40)<Mpos.x+395);
-}//close hitbox boolean
+  //boolean hitbox(){
+ // return((Bpos.x+40+xlength)>Mpos.x+405 && (Bpos.x+40)<Mpos.x+395);
+//}//close hitbox boolean
 
 //game state
 boolean isPlaying=true;
@@ -41,22 +41,8 @@ void GreenBar(){
   fill(0,255,0);
   rect(Bpos.x+40,Bpos.y+12,xlength,76);//randomise the length each round
  
- //using the hitbox boolean
- if (hitbox()==true){
- if(mousePressed){
-WinScreen();
-isPlaying=false;
- }//close mouse pressed
- }//close if
- if(hitbox()==false){
-   if(mousePressed)
-   LoseScreen();
- isPlaying=false;  
-}//close if
 
- if(mousePressed){
-   isPlaying= !isPlaying;
- }//close mouse pressed
+
 }//close green bar
 
 void MoveBar(){
@@ -73,25 +59,6 @@ void RedBar(){
    rect(Mpos.x+395, Mpos.y-5, 10, 36); 
 }//close red bar display
 
-//win screen
- void WinScreen(){
- fill(#70FF6F,200);//translucent GREEN screen
- strokeWeight(1);//thinner lines to fill the screen
- 
- //using h. for the following so that the shapes have cool effects from the handy renderer again
- h.setBackgroundColour(color(#5F905F,200));//fills the color between the lines, else its white
- h.rect(0,0,width,height);
- }//close win screen display
 
-//lose screen
-void LoseScreen(){
- fill(230,0,0,200);//translucent RED screen
- strokeWeight(1);//thinner lines to fill the screen
- 
- //using h. for the following so that the shapes have cool effects from the handy renderer
- h.setBackgroundColour(color(#5F0601,200));//fills the color between the lines, else its white
- h.rect(0,0,width,height);
- 
- }//close lose screen display
 
 }//close Meter class

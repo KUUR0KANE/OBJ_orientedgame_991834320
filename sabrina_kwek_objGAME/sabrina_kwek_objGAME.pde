@@ -38,6 +38,7 @@ void setup() {
 }
 
 void draw() {
+  if(isPlaying==true){
   background(120);
   noStroke();
 
@@ -127,6 +128,9 @@ void draw() {
   food.foodMenu();
 
   //button(400,800);
+  }//close isPlaying=true
+  else{
+  }//close isPlaying=false
 }//close draw block
 
 

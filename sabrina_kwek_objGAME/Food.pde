@@ -28,28 +28,27 @@ class Food {
 
     //loading images
     eggfry=loadImage("eggfry.png");
- //   sausage= loadImage("sosej.png");
- //   steak=loadImage("steak.png");
- //   rice=loadImage("friedrice.png");
- //   tomato=loadImage("tomaters.png");
- //   salmon=loadImage("salmon.png");
- //   eels=loadImage("eels.png");
+    sausage= loadImage("sosej.png");
+    steak=loadImage("steak.png");
+    rice=loadImage("friedrice.png");
+    tomato=loadImage("tomaters.png");
+    salmon=loadImage("salmon.png");
+    eels=loadImage("eels.png");
 
     //making list
     FoodImage.add(eggfry);//0
- //   FoodImage.add(sausage);//1
- //   FoodImage.add(steak);//2
- //   FoodImage.add(tomato);//3
- //   FoodImage.add(rice);//4
- //   FoodImage.add(eels);//5
- //  FoodImage.add(salmon);//6
+    FoodImage.add(sausage);//1
+    FoodImage.add(steak);//2
+    FoodImage.add(tomato);//3
+    FoodImage.add(rice);//4
+    FoodImage.add(eels);//5
+    FoodImage.add(salmon);//6
 
     foodindex=int(random(0, 6));//get only an int value
   }
 
   //images?
   void foodMenu() {
-    
   }//close the menu
   //Import the sprites for the food
 }//close food class

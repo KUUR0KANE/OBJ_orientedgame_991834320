@@ -93,9 +93,15 @@ void draw() {
   //lose.LoseScreen();
   //win.WinScreen();
   mbar.MeterBar();//move this to be beneath the pan after ur done testing
-  mbar.RedBar();
   mbar.GreenBar();
-
+  mbar.MoveBar();
+  //red bar should be on top
+  mbar.RedBar();
+  
+  
+  
+  
+  
   //draw the oil particles and make them splatter about the screen
   for (int i=0; i<particles.length; i=i+1) {
     particles[i]=new Oil(random(10, 990), random(100, 990));
@@ -129,3 +135,7 @@ void knobs(float X, float Y) {
   h.setBackgroundColour(color(#D10F1C));
   h.rect(X-2, Y-70, 4, 10);
 }//close knob drawing block
+
+//make the meter work
+void mousePressed(){
+}//close mouse pressed block

@@ -11,8 +11,9 @@ class Meter{
   Meter(){
   //Mpos= new PVector(MX,MY);
   Mpos= new PVector(100,20);
-  xlength=int( random(26,80));
-  Bspeedr= new PVector(random(0.1,0.3),0);//change x speed if needed
+  Bpos=new PVector(90,20);
+  xlength=int( random(10,80));
+  Bspeedr= new PVector(random(1,10),0);//change x speed if needed
   
   }//close Meter constructor
   
@@ -30,19 +31,45 @@ class Meter{
 //draw the green bar and make it move
 void GreenBar(){
   fill(0,255,0);
-  rect(Mpos.x+40,Mpos.y+12,xlength,76);//randomise the length each round
-  
-  //if((Mpox.x-25)<120; Mpos.x+25>800; Mpos.x)
+  rect(Bpos.x+40,Bpos.y+12,xlength,76);//randomise the length each round
+ 
+ 
+ if
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
 }//close green bar
 
+void MoveBar(){
+Bpos.add(Bspeedr);
+//if the green bar is within the meter keep moving, if touching edges reverse direction
+if(Bpos.x<80 || Bpos.x>780){
+  Bspeedr.x *=-1;// reverse the speed
+}//close move bar
 
-//drawing the red bar
+}//drawing the red bar
+
 void RedBar(){
   //red bar
    fill(255,0,0);
    rect(Mpos.x+395, Mpos.y-5, 10, 36); 
 }//close red bar display
 
-
+boolean selected(){
+  return(GreenBar>Mpos.x+405 && GreenBar<Mpos.x+395);
+}//close Seleted boolean
 
 }//close Meter class

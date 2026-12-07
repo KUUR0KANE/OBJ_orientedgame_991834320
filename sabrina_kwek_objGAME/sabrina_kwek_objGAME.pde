@@ -19,7 +19,7 @@ Pan fryingpan= new Pan();
 Lose lose= new Lose();
 Win win= new Win();
 Meter mbar=new Meter();
-Food food=new Food(500, 500);
+Food food;
 Fire fire=new Fire();
 
 //make array for oil particles
@@ -34,6 +34,7 @@ void setup() {
   k2= new PVector(250, 880);
   k3= new PVector(750, 880);
   k4= new PVector(900, 880);
+ food =new Food(500, 500);
 }
 
 void draw() {
@@ -101,7 +102,7 @@ void draw() {
 
   fire.flameOn(750, 600);
   fire.flameOn(700, 700);
-  //fire.flameOn(
+  fire.flameOn(700,400);
     //fire.flameOn(
    // fire.flameOn(
    // fire.flameOn(
@@ -123,7 +124,7 @@ void draw() {
 
 
 
-  //food.foodMenu();
+  food.foodMenu();
 
   //button(400,800);
 }//close draw block

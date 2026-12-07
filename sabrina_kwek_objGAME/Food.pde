@@ -27,13 +27,13 @@ class Food {
     speedr= new PVector(0.3, 0.3);////////////change if needed
 
     //loading images
-   // eggfry=loadImage("eggfry.png");
- //   sausage= loadImage("sosej");
- //   steak=loadImage("steak");
- //   rice=loadImage("friedrice");
- //   tomato=loadImage("tomaters");
- //   salmon=loadImage("salmon");
- //   eels=loadImage("eels");
+    eggfry=loadImage("eggfry.png");
+ //   sausage= loadImage("sosej.png");
+ //   steak=loadImage("steak.png");
+ //   rice=loadImage("friedrice.png");
+ //   tomato=loadImage("tomaters.png");
+ //   salmon=loadImage("salmon.png");
+ //   eels=loadImage("eels.png");
 
     //making list
     FoodImage.add(eggfry);//0
@@ -49,7 +49,7 @@ class Food {
 
   //images?
   void foodMenu() {
-    //image(eggfry, 500, 500);
+    
   }//close the menu
   //Import the sprites for the food
 }//close food class

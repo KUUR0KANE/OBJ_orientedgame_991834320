@@ -20,6 +20,7 @@ Lose lose= new Lose();
 Win win= new Win();
 Meter mbar=new Meter();
 Food food=new Food(500, 500);
+Fire fire=new Fire();
 
 //make array for oil particles
 Oil[]particles=new  Oil[int(random(5, 10))];//change the length if needed
@@ -98,7 +99,7 @@ void draw() {
   //red bar should be on top
   mbar.RedBar();
   
-  
+  fire.flameOn(800,700);
   
   
   
@@ -112,7 +113,7 @@ void draw() {
 
 
 
-//////////////////////////////////////////////ASK PROF KIT AB THIS
+
   //food.foodMenu();
 
   //button(400,800);
@@ -135,6 +136,8 @@ void knobs(float X, float Y) {
   h.setBackgroundColour(color(#D10F1C));
   h.rect(X-2, Y-70, 4, 10);
 }//close knob drawing block
+
+
 
 //make the meter work
 void mousePressed(){

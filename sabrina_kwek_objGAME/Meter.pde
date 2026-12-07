@@ -34,7 +34,16 @@ void GreenBar(){
   rect(Bpos.x+40,Bpos.y+12,xlength,76);//randomise the length each round
  
  
- if
+ if (hitbox()==true){
+ if(mousePressed){
+   background(255,0,0);
+ }
+ 
+ 
+ 
+ 
+ }//close if
+   
  
  
  
@@ -68,8 +77,8 @@ void RedBar(){
    rect(Mpos.x+395, Mpos.y-5, 10, 36); 
 }//close red bar display
 
-boolean selected(){
-  return(GreenBar>Mpos.x+405 && GreenBar<Mpos.x+395);
+boolean hitbox(){
+  return((Bpos.x+40+xlength)>Mpos.x+405 && (Bpos.x+40)<Mpos.x+395);
 }//close Seleted boolean
 
 }//close Meter class

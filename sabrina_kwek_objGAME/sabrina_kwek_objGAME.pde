@@ -71,7 +71,7 @@ void draw() {
   //draw knob1
   knobs(0, 0);
   popMatrix();//reset (0,0) to the real thing
-  
+
   //KNOB 3!!!
   pushMatrix();//push matrix to set the pivot about the new (0,0)-->k3.x,k3.y
   translate(k3.x, k3.y);
@@ -79,15 +79,15 @@ void draw() {
   //draw knob1
   knobs(0, 0);
   popMatrix();//reset (0,0) to the real thing
-  
-    //KNOB 4!!!!
+
+  //KNOB 4!!!!
   pushMatrix();//push matrix to set the pivot about the new (0,0)-->k3.x,k3.y
   translate(k4.x, k4.y);
   rotate(frameCount/800.0);//this ones a slow poke,clockwise
   //draw knob1
   knobs(0, 0);
   popMatrix();//reset (0,0) to the real thing
-  
+
 
   /////////////////////////TEST DRAWINGS////////////////////
 
@@ -98,13 +98,22 @@ void draw() {
   mbar.MoveBar();
   //red bar should be on top
   mbar.RedBar();
-  
-  fire.flameOn(800,700);
-  
-  
-  
-  //draw the oil particles and make them splatter about the screen
-  for (int i=0; i<particles.length; i=i+1) {
+
+  fire.flameOn(750, 600);
+  fire.flameOn(700, 700);
+  //fire.flameOn(
+    //fire.flameOn(
+   // fire.flameOn(
+   // fire.flameOn(
+   // fire.flameOn(
+  //  fire.flameOn(
+    //fire.flameOn(
+   // fire.flameOn(
+
+
+
+    //draw the oil particles and make them splatter about the screen
+    for (int i=0; i<particles.length; i=i+1) {
     particles[i]=new Oil(random(10, 990), random(100, 990));
     particles[i].oilParticle();
     particles[i].oilMove();
@@ -140,5 +149,5 @@ void knobs(float X, float Y) {
 
 
 //make the meter work
-void mousePressed(){
+void mousePressed() {
 }//close mouse pressed block

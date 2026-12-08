@@ -130,7 +130,7 @@ void draw() {
 
     food.foodMenu();
 
-    //button(400,800);
+    
   }//close isPlaying=true
   else {
     if ((mbar.Bpos.x+40+mbar.xlength)>mbar.Mpos.x+405 && (mbar.Bpos.x+40)<mbar.Mpos.x+395) {

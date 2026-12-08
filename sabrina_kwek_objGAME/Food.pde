@@ -1,7 +1,7 @@
 class Food {
 
   PVector Fpos;
-  PVector speedr;//speed+direction
+  
 
 
   //all my images!!!!
@@ -26,7 +26,7 @@ class Food {
   //constructor
   Food( float FoodX, float FoodY) {
     Fpos= new PVector(FoodX,FoodY);
-    speedr= new PVector(0.3, 0.3);////////////change if needed
+  
 
     //loading images
     eggfry=loadImage("eggfry.png");

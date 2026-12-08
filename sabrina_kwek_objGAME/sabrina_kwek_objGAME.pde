@@ -135,18 +135,14 @@ void draw() {
   else {
     if ((mbar.Bpos.x+40+mbar.xlength)>mbar.Mpos.x+405 && (mbar.Bpos.x+40)<mbar.Mpos.x+395) {
       WinScreen();
-
-      if (isPlaying==false) {
+      //checks the position of the green bar and prints the new bar if position is correct
         if (mousePressed) {
-
-      
+     
           mbar=new Meter();
           mbar.xlength= random(10, 80);
           println(mbar.xlength);//checking
-          //WinScreen();
-          isPlaying=!isPlaying;
+         
         }//close first mousepressed
-      }
     }//close hitbox
 
     else {
@@ -155,7 +151,7 @@ void draw() {
 
       if (mousePressed) {
         isPlaying=!isPlaying;
-      }
+      }//close isPlaying
     }//close else
   }//close else for win screen
 }//close draw block
@@ -194,8 +190,6 @@ void LoseScreen() {
 
 
 //make the meter work
-void mousePressed() {
-  //if(mouseX>=400 && mouseX<=600 && mouseY>=800 && mouseY<=900){
-  mbar.isPlaying=!mbar.isPlaying;
-  //}//close if
+void mousePressed() { 
+  mbar.isPlaying=!mbar.isPlaying; 
 }//close mouse pressed block

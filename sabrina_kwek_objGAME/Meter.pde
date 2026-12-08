@@ -7,9 +7,7 @@ class Meter{
   PVector Mpos;// Meter position
   float xlength;
   
-  //boolean hitbox(){
- // return((Bpos.x+40+xlength)>Mpos.x+405 && (Bpos.x+40)<Mpos.x+395);
-//}//close hitbox boolean
+
 
 //game state
 boolean isPlaying=true;

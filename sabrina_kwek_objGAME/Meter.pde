@@ -53,6 +53,8 @@ if(Bpos.x<80 || Bpos.x>780){
 }//close if
 }//make the bar move
 
+
+
 void RedBar(){
   //red bar
    fill(255,0,0);

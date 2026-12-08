@@ -19,11 +19,15 @@ class Food {
 
   //int value for the list
   int foodindex;
-
+  
+  float FoodX;
+  float FoodY;
 
   //constructor
-  Food(float FoodX, float FoodY) {
-    Fpos= new PVector(FoodX, FoodY);
+  Food( float FoodX, float FoodY) {
+    //FoodX=mouseX;
+    // FoodY=mouseY;
+    Fpos= new PVector(FoodX,FoodY);
     speedr= new PVector(0.3, 0.3);////////////change if needed
 
     //loading images
@@ -49,9 +53,6 @@ class Food {
 
   //images?
   void foodMenu() {
-    for(int f=0; f<FoodImage.size(); f=f+1){
-     FoodImage.add(new PImage()); 
-    }   
+    image(FoodImage.get(foodindex), Fpos.x, Fpos.y);
   }//close the menu
-  //Import the sprites for the food
 }//close food class

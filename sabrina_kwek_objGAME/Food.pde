@@ -25,8 +25,6 @@ class Food {
 
   //constructor
   Food( float FoodX, float FoodY) {
-    //FoodX=mouseX;
-    // FoodY=mouseY;
     Fpos= new PVector(FoodX,FoodY);
     speedr= new PVector(0.3, 0.3);////////////change if needed
 

@@ -64,7 +64,7 @@ void draw() {
     //draw the pan
     fryingpan.Fryingpan();
 
-//constrain the food about the pan position
+    //constrain the food about the pan position
     Fx=mouseX;
     Fy=mouseY;
     Fx=constrain(Fx, 300, 700);
@@ -108,14 +108,16 @@ void draw() {
     popMatrix();//reset (0,0) to the real thing
 
 
-    /////////////////////////TEST DRAWINGS////////////////////
+    ///////////////////////// DRAWINGS////////////////////
 
-    mbar.MeterBar();//move this to be beneath the pan after ur done testing
-    mbar.GreenBar();
-    mbar.MoveBar();
+    //Bars on the top of the screen
+    mbar.MeterBar();//big black/gray bar
+    mbar.GreenBar();//MOVING BAR
+    mbar.MoveBar();//MKAE THE BAR MOVE
     //red bar should be on top
     mbar.RedBar();
 
+    //draw the fire...uhm drawing more than 2 kills my laptop so this is all I have
     fire.flameOn((fryingpan.panpos.x+300), (fryingpan.panpos.y+0));
     fire.flameOn((fryingpan.panpos.x-300), (fryingpan.panpos.y+0));
 
@@ -136,15 +138,24 @@ void draw() {
 
       if (isPlaying==false) {
         if (mousePressed) {
+
+      
+          mbar=new Meter();
+          mbar.xlength= random(10, 80);
+          println(mbar.xlength);//checking
+          //WinScreen();
           isPlaying=!isPlaying;
-          // mbar.Bpos.x=90;
-          //mbar.Bpos.y=20;
-        }
+        }//close first mousepressed
       }
     }//close hitbox
 
     else {
+      isPlaying=false;
       LoseScreen();
+
+      if (mousePressed) {
+        isPlaying=!isPlaying;
+      }
     }//close else
   }//close else for win screen
 }//close draw block

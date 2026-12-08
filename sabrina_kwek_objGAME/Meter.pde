@@ -5,7 +5,7 @@ class Meter{
   PVector Bspeedr;//Bar speed+ direction
   PVector Bpos; //bar position
   PVector Mpos;// Meter position
-  int xlength;
+  float xlength;
   
   //boolean hitbox(){
  // return((Bpos.x+40+xlength)>Mpos.x+405 && (Bpos.x+40)<Mpos.x+395);
@@ -20,7 +20,7 @@ boolean isPlaying=true;
   //Mpos= new PVector(MX,MY);
   Mpos= new PVector(100,20);
   Bpos=new PVector(90,20);
-  xlength=int( random(10,80));
+  xlength= random(10,80);
   Bspeedr= new PVector(random(1,10),0);//change x speed if needed
   
   }//close Meter constructor
@@ -40,8 +40,6 @@ boolean isPlaying=true;
 void GreenBar(){
   fill(0,255,0);
   rect(Bpos.x+40,Bpos.y+12,xlength,76);//randomise the length each round
- 
-
 
 }//close green bar
 
